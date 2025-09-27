@@ -1,0 +1,92 @@
+<html>
+<head>
+  
+  <title>Loop and Form Example</title>
+  <script src="sc.js" defer></script>
+  <style>
+
+
+
+
+
+    body {
+      font-family: Arial, sans-serif;
+      margin: 20px;
+    }
+    fieldset {
+      margin-bottom: 20px;
+      padding: 15px;
+      border: 2px solid #333;
+      border-radius: 8px;
+    }
+    legend {
+      font-weight: bold;
+      color: #333;
+    }
+    button {
+      margin-top: 10px;
+      padding: 8px 12px;
+      border: none;
+      background-color: #4CAF50;
+      color: white;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+    button:hover {
+      background-color: #45a049;
+    }
+    .output {
+      margin-top: 10px;
+      font-weight: bold;
+      color: darkblue;
+    }
+  </style>
+</head>
+<body>
+  <h2>JavaScript Loops + Form Elements</h2>
+
+  <!-- For Loop Example -->
+  <fieldset>
+    <legend>For Loop (1 to 5)</legend>
+    <button onclick="runForLoop()">Show Numbers</button>
+    <div id="forOutput" class="output"></div>
+  </fieldset>
+
+  <!-- While Loop Example -->
+  <fieldset>
+    <legend>While Loop (Even Numbers up to 10)</legend>
+    <button onclick="runWhileLoop()">Show Evens</button>
+    <div id="whileOutput" class="output"></div>
+  </fieldset>
+
+  
+
+  <!-- Do While Loop Example -->
+  <fieldset>
+    <legend>Do...While Loop (Countdown from 5)</legend>
+    <button onclick="runDoWhileLoop()">Show Countdown</button>
+    <div id="doWhileOutput" class="output"></div>
+  </fieldset>
+
+  <!-- Radio Buttons -->
+  <fieldset>
+    <legend>Choose a Programming Language</legend>
+    <label><input type="radio" name="language" value="JavaScript"> JavaScript</label><br>
+    <label><input type="radio" name="language" value="Python"> Python</label><br>
+    <label><input type="radio" name="language" value="C++"> C++</label><br>
+    <button onclick="getSelectedLanguage()">Submit</button>
+    <div id="radioOutput" class="output"></div>
+  </fieldset>
+
+  <!-- Checkboxes -->
+  <fieldset>
+    <legend>Select Your Hobbies</legend>
+    <label><input type="checkbox" name="hobby" value="Reading"> Reading</label><br>
+    <label><input type="checkbox" name="hobby" value="Traveling"> Traveling</label><br>
+    <label><input type="checkbox" name="hobby" value="Gaming"> Gaming</label><br>
+    <button onclick="getSelectedHobbies()">Submit</button>
+    <div id="checkOutput" class="output"></div>
+  </fieldset>
+
+</body>
+</html>

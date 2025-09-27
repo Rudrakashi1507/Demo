@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Simple Dynamic Webpage</title>
+  <style>
+    body { font-family: Arial, sans-serif; padding: 20px; }
+    #message { margin-top: 20px; font-size: 1.2em; color: #333; }
+    button { padding: 10px 15px; font-size: 1em; }
+  </style>
+</head>
+<body>
+
+  <h1>Welcome!</h1>
+  <button id="changeTextBtn">Click me!</button>
+  <p id="message">This is the original message.</p>
+
+  <script>
+    // Select the button and the message paragr                          aph
+    const button = document.getElementById('changeTextBtn');
+    const message = document.getElementById('message');
+
+    // Add click event listener
+    button.addEventListener('click', () => {
+      message.textContent = 'You clicked the button! The message changed dynamically.';
+    });
+  </script>
+
+</body>
+</html>

@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Online Course</title>
+  <style>
+    :root{
+      --max-width: 720px;
+      --gap: 0.35rem;
+      --accent: #1f6feb;
+      --text: #222;
+      --muted: #555;
+    }
+
+    body{
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+      color: var(--text);
+      background: #f7f9fc;
+      display: flex;
+      align-items: flex-start;
+      justify-content: center;
+      padding: 40px 16px;
+      box-sizing: border-box;
+    }
+
+    .container{
+      background: #fff;
+      width: 100%;
+      max-width: var(--max-width);
+      border-radius: 12px;
+      box-shadow: 0 6px 20px rgba(17,24,39,0.06);
+      padding: 28px;
+    }
+
+    h1{
+      margin: 0 0 16px 0;
+      font-size: 1.4rem;
+      color: var(--accent);
+      letter-spacing: 0.2px;
+    }
+
+    /* outer ordered list styling */
+    ol.course {
+      margin: 0;
+      padding-left: 1.1rem; /* controls numeric alignment */
+      counter-reset: section;
+    }
+
+    ol.course > li {
+      margin: 0 0 12px 0;
+      padding: 6px 0;
+      line-height: 1.45;
+    }
+
+    /* inner unordered list styling */
+    ol.course li > ul {
+      margin: var(--gap) 0 0 1.35rem;
+      padding-left: 0;
+      list-style: none;
+    }
+
+    /* simulate simple bullets for inner items */
+    ol.course li > ul li {
+      position: relative;
+      padding-left: 1.05rem;
+      margin: 6px 0;
+      color: var(--muted);
+    }
+    ol.course li > ul li::before{
+      content: "•";
+      position: absolute;
+      left: 0;
+      top: 0;
+      transform: translateY(0.05rem);
+      font-size: 0.9rem;
+      color: var(--accent);
+    }
+
+    /* small responsive tweak */
+    @media (max-width:420px){
+      .container{ padding: 20px; }
+      h1{ font-size: 1.15rem; }
+    }
+  </style>
+</head>
+<body>
+  <main class="container" role="main">
+    <h1>online course</h1>
+
+    <ol class="course">
+      <li>
+        web programming
+        <ul>
+          <li>html</li>
+          <li>css</li>
+          <li>java script</li>
+        </ul>
+      </li>
+
+      <li>
+        php frame work
+        <ul>
+          <li>lavavel</li>
+          <li>cupeake</li>
+          <li>slim</li>
+        </ul>
+      </li>
+    </ol>
+  </main>
+</body>
+</html>

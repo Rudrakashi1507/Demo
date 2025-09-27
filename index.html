@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Loops & Selections</title>
+</head>
+<body>
+  <h2>For Loop Example</h2>
+  <button onclick="runForLoop()">Run For Loop</button>
+  <div id="forOutput"></div>
+
+  <h2>While Loop Example</h2>
+  <button onclick="runWhileLoop()">Run While Loop</button>
+  <div id="whileOutput"></div>
+
+  <h2>Do While Loop Example</h2>
+  <button onclick="runDoWhileLoop()">Run Do While Loop</button>
+  <div id="doWhileOutput"></div>
+
+  <h2>Radio Button Example</h2>
+  <input type="radio" name="language" value="JavaScript"> JavaScript
+  <input type="radio" name="language" value="Python"> Python
+  <input type="radio" name="language" value="C++"> C++
+  <button onclick="getSelectedLanguage()">Check Language</button>
+  <div id="radioOutput"></div>
+
+  <h2>Checkbox Example</h2>
+  <input type="checkbox" name="hobby" value="Reading"> Reading
+  <input type="checkbox" name="hobby" value="Gaming"> Gaming
+  <input type="checkbox" name="hobby" value="Traveling"> Traveling
+  <input type="checkbox" name="hobby" value="Music"> Music
+  <button onclick="getSelectedHobbies()">Check Hobbies</button>
+  <div id="checkOutput"></div>
+
+  <!-- Yaha aapka JS code paste karein -->
+  <script>
+    // For Loop
+    function runForLoop() {
+      let result = "";
+      for (let i = 1; i <= 20; i++) {
+        result += i + " ";
+      }
+      document.getElementById("forOutput").innerText = result;
+    }
+
+    // While Loop
+    function runWhileLoop() {
+      let i = 2, result = "";
+      while (i <= 24) {
+        result += i + " ";
+        i += 4;
+      }
+      document.getElementById("whileOutput").innerText = result;
+    }
+
+    // Do While Loop
+    function runDoWhileLoop() {
+      let i = 5, result = "";
+      do {
+        result += i + " ";
+        i--;
+      } while (i >= 1);
+      document.getElementById("doWhileOutput").innerText = result;
+    }
+
+    // Radio Button Selection
+    function getSelectedLanguage() {
+      let radios = document.getElementsByName("language");
+      let selected = "";
+      for (let i = 0; i < radios.length; i++) {
+        if (radios[i].checked) {
+          selected = radios[i].value;
+          break;
+        }
+      }
+      document.getElementById("radioOutput").innerText =
+        selected ? "You selected: " + selected : "Please select one!";
+    }
+
+    // Checkbox Selection
+    function getSelectedHobbies() {
+      let checkboxes = document.getElementsByName("hobby");
+      let selected = [];
+      for (let i = 0; i < checkboxes.length; i++) {
+        if (checkboxes[i].checked) {
+          selected.push(checkboxes[i].value);
+        }
+      }
+      document.getElementById("checkOutput").innerText =
+        selected.length > 0
+          ? "Your hobbies: " + selected.join(", ")
+          : "Please select at least one!";
+    }
+  </script>
+</body>
+</html>
